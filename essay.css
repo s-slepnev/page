@@ -1,0 +1,125 @@
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Mono";
+  src: url("fonts/pt-mono.woff2") format("woff2");
+  font-display: swap;
+}
+
+html {
+  background: #05060c;
+}
+
+body {
+  margin: 0;
+  color: #e7e4ee;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 32%;
+  filter: blur(24px) saturate(0.9);
+  transform: scale(1.08);
+}
+
+.veil {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 7, 12, 0.78);
+}
+
+.back {
+  position: fixed;
+  z-index: 2;
+  top: 40px;
+  left: 40px;
+  font-family: "PT Mono", ui-monospace, monospace;
+  font-size: 13px;
+  color: rgba(231, 228, 238, 0.75);
+  text-decoration: none;
+}
+
+.back:hover {
+  color: #f1eef6;
+  text-decoration: underline;
+}
+
+.essay {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 140px 24px 120px;
+}
+
+.meta {
+  margin: 0 0 16px;
+  font-family: "PT Mono", ui-monospace, monospace;
+  font-size: 12px;
+  color: rgba(231, 228, 238, 0.55);
+}
+
+h1 {
+  margin: 0 0 56px;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: #f1eef6;
+}
+
+.essay p {
+  margin: 0 0 1.4em;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(231, 228, 238, 0.88);
+}
+
+.essay a {
+  color: #f1eef6;
+  text-decoration: underline;
+  text-decoration-color: rgba(241, 238, 246, 0.35);
+  text-underline-offset: 3px;
+}
+
+.essay a:hover {
+  text-decoration-color: #f1eef6;
+}
+
+::selection {
+  background: rgba(242, 211, 162, 0.35);
+}
+
+@media (max-width: 600px) {
+  .back {
+    top: 24px;
+    left: 24px;
+    padding: 6px 10px;
+    margin: -6px -10px;
+    background: rgba(6, 7, 12, 0.7);
+  }
+
+  .essay {
+    padding-top: 96px;
+  }
+
+  h1 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+
+  .essay p {
+    font-size: 17px;
+  }
+}

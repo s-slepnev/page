@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasha Slepnev</title>
+<link rel="stylesheet" href="styles.css">
+<script src="planets.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<img class="bg" src="assets/nebula-rho.jpg" alt="">
+<div class="shade"></div>
+<canvas id="planets" aria-hidden="true"></canvas>
+<main id="main">
+<h1 class="site-name">sasha slepnev</h1>
+<p class="about">i build stuff and occasionally write things</p>
+<a class="planet" id="planet-essays" data-id="essays" href="#essays"><span class="sr">research &amp; essays</span></a>
+<a class="planet" id="planet-builds" data-id="builds" href="#builds"><span class="sr">builds</span></a>
+<a class="planet" id="planet-contact" data-id="contact" href="#contact"><span class="sr">contact</span></a>
+<span class="label" data-for="essays" aria-hidden="true">essays</span>
+<span class="label" data-for="builds" aria-hidden="true">builds</span>
+<span class="label" data-for="contact" aria-hidden="true">contact</span>
+<p class="credit">Rho Ophiuchi · NASA, ESA, CSA, STScI, K. Pontoppidan (STScI) · CC BY 4.0</p>
+</main>
+<section class="panel" id="panel-essays" role="dialog" aria-modal="true" aria-labelledby="title-essays" hidden>
+<button class="back" type="button">← back</button>
+<div class="col">
+<h2 id="title-essays" tabindex="-1">research &amp; essays</h2>
+<ol class="rows">
+<li class="live"><span class="date">2026.12.17</span><a class="name" href="essays/ai-cultists-and-their-pills-of-delirium.html">AI Cultists and Their Pills of Delirium</a></li>
+<li><span class="date">----.--.--</span><span class="name">working on it hold on</span></li>
+</ol>
+</div>
+</section>
+<section class="panel" id="panel-builds" role="dialog" aria-modal="true" aria-labelledby="title-builds" hidden>
+<button class="back" type="button">← back</button>
+<div class="col">
+<h2 id="title-builds" tabindex="-1">builds</h2>
+<p class="line">coming soon</p>
+<p class="sub">working on something big right now 👀</p>
+</div>
+</section>
+<section class="panel" id="panel-contact" role="dialog" aria-modal="true" aria-labelledby="title-contact" hidden>
+<button class="back" type="button">← back</button>
+<div class="col">
+<h2 id="title-contact" tabindex="-1">contact</h2>
+<ul class="links">
+<li><a href="#contact" class="mail" data-u="vvenpelsahsas" data-d="moc.liamg"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>Email</a></li>
+<li><a href="https://x.com/sashaslepnev" target="_blank" rel="noopener" aria-label="X, @sashaslepnev" title="@sashaslepnev"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path transform="translate(3 3) scale(.75)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+</ul>
+</div>
+</section>
+</body>
+</html>
